@@ -1,10 +1,10 @@
-# 🧢 Smart Cap for Visually Impaired Persons
+#  Smart Cap for Visually Impaired Persons
 
 An Arduino-based wearable assistive device designed to help visually impaired individuals detect nearby obstacles using ultrasonic sensing and real-time audio feedback. The system continuously measures the distance to objects in front of the user and alerts them through a buzzer when an obstacle is detected within a predefined range.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Navigating unfamiliar environments can be challenging for visually impaired individuals due to obstacles that are difficult to detect using a traditional walking cane alone. This project aims to provide an additional layer of safety by integrating an ultrasonic sensor with an Arduino microcontroller to detect nearby obstacles and provide immediate auditory feedback.
 
@@ -12,7 +12,7 @@ The prototype is lightweight, cost-effective, and demonstrates the fundamentals 
 
 ---
 
-## ✨ Features
+##  Features
 
 - Real-time obstacle detection
 - Audible buzzer alerts
@@ -22,7 +22,7 @@ The prototype is lightweight, cost-effective, and demonstrates the fundamentals 
 
 ---
 
-## 🛠️ Hardware Components
+##  Hardware Components
 
 | Component | Quantity |
 |-----------|---------:|
@@ -35,7 +35,7 @@ The prototype is lightweight, cost-effective, and demonstrates the fundamentals 
 
 ---
 
-## ⚙️ Working Principle
+##  Working Principle
 
 1. The HC-SR04 ultrasonic sensor continuously measures the distance to nearby objects.
 2. The Arduino Uno processes the measured distance.
@@ -45,7 +45,7 @@ The prototype is lightweight, cost-effective, and demonstrates the fundamentals 
 
 ---
 
-## 🔌 Circuit Connections
+##  Circuit Connections
 
 | Arduino Pin | Connected Component |
 |-------------|--------------------|
@@ -57,11 +57,11 @@ The prototype is lightweight, cost-effective, and demonstrates the fundamentals 
 
 ---
 
-## 📷 Prototype
+##  Prototype
 
 > Prototype of the wearable smart cap.
 
-## 📷 Prototype
+##  Prototype
 
 <p align="center">
   <img src="images/prototype.jpg" alt="Smart Cap Prototype" width="500">
@@ -71,7 +71,7 @@ The prototype is lightweight, cost-effective, and demonstrates the fundamentals 
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```
 iot-smart-cap-for-visually-impaired
@@ -84,7 +84,7 @@ iot-smart-cap-for-visually-impaired
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Multiple ultrasonic sensors for wider obstacle coverage
 - Vibration motor for silent feedback
@@ -96,7 +96,7 @@ iot-smart-cap-for-visually-impaired
 
 ---
 
-## 💡 Applications
+##  Applications
 
 - Assistive technology for visually impaired individuals
 - Embedded systems learning
@@ -105,7 +105,7 @@ iot-smart-cap-for-visually-impaired
 
 ---
 
-## 👨‍💻 Technologies Used
+##  Technologies Used
 
 - Arduino IDE
 - Embedded C / Arduino C++
@@ -115,7 +115,7 @@ iot-smart-cap-for-visually-impaired
 
 ---
 
-## 👤 Author
+##  Author
 
 **Varun Deepak Kakarla**
 
@@ -124,6 +124,6 @@ Electronics and Communication Engineering
 SRM Institute of Science and Technology
 
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 This project was developed as part of an academic embedded systems project. The initial implementation was inspired by online Arduino tutorials and was adapted, assembled, and tested as a wearable obstacle detection prototype.
